@@ -42,19 +42,19 @@ Since 2024, Monika Barget has expanded the *Machines of Knowledge* teaching mate
 
 ### Case Studies including Ready-Made Data Sets for Team Presentations
 
-- [Body Image](https://monikabarget.github.io/distant-reading/pages_tasksheet_bodyimage.html)  
-- [Elon Musk](https://monikabarget.github.io/distant-reading/pages_tasksheet_elonmusk.html)  
-- [Epstein](https://monikabarget.github.io/distant-reading/pages_tasksheet_epstein.html)
+- [Body Image](https://maastrichtuniversitypress.github.io/distant-reading/pages_tasksheet_bodyimage.html)  
+- [Elon Musk](https://maastrichtuniversitypress.github.io/distant-reading/pages_tasksheet_elonmusk.html)  
+- [Epstein](https://maastrichtuniversitypress.github.io/distant-reading/pages_tasksheet_epstein.html)
 
 ### Case Studies for Data Scraping and Final Essays
 
-- [Waste Colonialism](https://monikabarget.github.io/distant-reading/pages_tasksheet_wastecolonialism.html)  
-- [Witchcraft](https://monikabarget.github.io/distant-reading/pages_tasksheet_witchcraft.html)  
-- [Seretse Khama](https://monikabarget.github.io/distant-reading/pages_tasksheet_seretsekhama.html)  
-- [Slavery](https://monikabarget.github.io/distant-reading/pages_tasksheet_slavery.html)  
-- [Soraya Esfandiary](https://monikabarget.github.io/distant-reading/pages_tasksheet_sorayaesfandiary.html)   
-- [Race](https://monikabarget.github.io/distant-reading/pages_tasksheet_race.html)  
-- [Girlboss](https://monikabarget.github.io/distant-reading/pages_tasksheet_girlboss.html)  
+- [Waste Colonialism](https://maastrichtuniversitypress.github.io/distant-reading/pages_tasksheet_wastecolonialism.html)  
+- [Witchcraft](https://maastrichtuniversitypress.github.io/distant-reading/pages_tasksheet_witchcraft.html)  
+- [Seretse Khama](https://maastrichtuniversitypress.github.io/distant-reading/pages_tasksheet_seretsekhama.html)  
+- [Slavery](https://maastrichtuniversitypress.github.io/distant-reading/pages_tasksheet_slavery.html)  
+- [Soraya Esfandiary](https://maastrichtuniversitypress.github.io/distant-reading/pages_tasksheet_sorayaesfandiary.html)   
+- [Race](https://maastrichtuniversitypress.github.io/distant-reading/pages_tasksheet_race.html)  
+- [Girlboss](https://maastrichtuniversitypress.github.io/distant-reading/pages_tasksheet_girlboss.html)  
 
 ## Working with Voyant Tools
 

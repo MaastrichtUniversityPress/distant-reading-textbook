@@ -38,7 +38,7 @@ Up to a range of about 50000 social media posts, data can still be cleaned semi-
   
 - [Text cleaner](https://textcleaner.net/?utm_content=cmp-true) is a browser-based, all-in-one text cleaning and text formatting online tool that can perform many simple and complex text operations including format text, clean text, remove line breaks, strip HTML, convert case, and find and replace text online. You can copy and paste text to the input box on the website and select the cleaning operations.
   
-- [OpenRefine](https://openrefine.org/), which you can directly run on the UM DSRI, is a powerful free, open source tool for working with messy data in spreadsheets. Open Refines helps you clean data but also has options for exporting them into new formats. Please check out the [Skills 1.3 Open Refine](https://monikabarget.github.io/distant-reading/pages_skills1_3_OpenRefine.html) page for more details!
+- [OpenRefine](https://openrefine.org/), which you can directly run on the UM DSRI, is a powerful free, open source tool for working with messy data in spreadsheets. Open Refines helps you clean data but also has options for exporting them into new formats. Please check out the [Skills 1.3 Open Refine](https://maastrichtuniversitypress.github.io/distant-reading/pages_skills1_3_OpenRefine.html) page for more details!
 
 ## Cleaning (larger) data sets with scripts
 

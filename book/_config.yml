@@ -23,7 +23,7 @@ sphinx:
       use_thebe_lite: true
       exclude_patterns: ["**/_*.yml", "**/*.md", "**/*.ipynb"]
 
-    html_baseurl: "https://monikabarget.github.io/distant-reading-textbook/"
+    html_baseurl: "https://maastrichtuniversitypress.github.io/distant-reading-textbook/"
 
     html_theme_options:
 
