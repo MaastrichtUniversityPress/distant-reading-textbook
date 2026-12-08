@@ -31,6 +31,8 @@ parts:
               title: Skills Session 2
             - file: docs/pages_skills_session3
               title: Skills Session 3
+            - file: docs/pages_skills_advanced_coding
+              title: Advanced Coding
           - file: docs/pages_tutorial_week1
             title: Tutorial Week 1
           - file: docs/pages_tutorial_week2
@@ -49,7 +51,7 @@ parts:
       - file: docs/pages_dsri
         title: NLP on the Maastricht DSRI
         sections:
-          - file: docs/pages_dsri_vpnclient
+          - file: docs/pages_skills_dsri_vpnclient
             title: Set up UM VPN Client
           - file: docs/pages_dsri_batchdownload
             title: Batch Download DSRI
@@ -89,27 +91,37 @@ parts:
               - file: docs/pages_datacollection_applestore_scraper
                 title: Python code for Apple Store
               - file: docs/pages_datacollection_applestore_quickanalysis
-                title: Python code for Apple Store
+                title: Quick Analysis of Apple Store Reviews
           - file: docs/pages_datacollection_mastodon
             title: Mastodon
           - file: docs/pages_datacollection_meta
             title: Meta
           - file: docs/pages_datacollection_reddit
             title: Reddit
-          - file: docs/pages_datascraping_twitter
-            title: Twitter / X
           - file: docs/pages_datacollection_youtube
             title: YouTube
+            sections:
+              - file: docs/pages_datacollection_youtube_scraper
+                title: Collecting YouTube Comments
           - file: docs/pages_datacollection_googlenews
             title: Google News
+          - file: docs/pages_datacollection_wdsa
+            title: Converting WDRA HTML to Excel
 
       - file: docs/pages_datacleaning
         title: Data Cleaning
         sections:
           - file: docs/pages_datacleaning_openrefine
             title: Data Cleaning with OpenRefine
+          - file: docs/pages_datacleaning_excel
+            title: Data Cleaning with Excel
           - file: docs/pages_datacleaning_python
             title: Data Cleaning with Python
+            sections:
+              - file: docs/pages_datacleaning_python_multi
+                title: Cleaning Multiple Text Files
+              - file: docs/pages_datacleaning_python_merge
+                title: Merging Text Files into a Corpus
 
       - file: docs/pages_dataarchiving
         title: Data Archiving
@@ -128,38 +140,32 @@ parts:
             title: Miley Cyrus
           - file: docs/pages_dataanalysis_monarchy
             title: British Monarchy
-          - file: docs/pages_dataanalysis_menstruation
-            title: Menstruation
-          - file: docs/pages_dataanalysis_reviewsCSV
-            title: Review Data (CSV)
 
-      - file: docs/pages_tasksheets_presentations
-        title: Task Sheets Group Presentations
+      - file: docs/pages_tasksheets_overview
+        title: Task Sheets
         sections:
           - file: docs/pages_tasksheet_elonmusk
-            title: Elon Musk
+            title: "Presentation: Elon Musk"
           - file: docs/pages_tasksheet_seretsekhama
-            title: Seretse Khama
+            title: "Presentation: Seretse Khama"
           - file: docs/pages_tasksheet_slavery
-            title: Slavery
+            title: "Presentation: Slavery"
           - file: docs/pages_tasksheet_sorayaesfandiary
-            title: Soraya Esfandiary
+            title: "Presentation: Soraya Esfandiary"
           - file: docs/pages_tasksheet_wastecolonialism
-            title: Waste Colonialism
+            title: "Presentation: Waste Colonialism"
           - file: docs/pages_tasksheet_witchcraft
-            title: Witchcraft
+            title: "Presentation: Witchcraft"
           - file: docs/pages_tasksheet_race
-            title: Race
-
-      - file: docs/pages_tasksheets_essays
-        title: Task Sheets Essays
-        sections:
+            title: "Presentation: Race"
           - file: docs/pages_tasksheet_epstein
-            title: Epstein
+            title: "Essay: Epstein"
           - file: docs/pages_tasksheet_girlboss
-            title: Girlboss
+            title: "Essay: Girlboss"
           - file: docs/pages_tasksheet_domesticviolence
-            title: Domestic Violence
+            title: "Essay: Domestic Violence"
+          - file: docs/pages_tasksheet_menstruation
+            title: Menstruation
 
       - file: docs/pages_acknowledgements
         title: Acknowledgements
