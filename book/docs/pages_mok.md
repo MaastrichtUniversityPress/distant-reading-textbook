@@ -2,7 +2,7 @@
 
 ### What the course is about...
 
-<img src="../logos/Poster_Machines-of-Knowledge.png" alt="Poster Machines of Knowledge" style="width:50%; float:left"> 
+<img src="../logos/Poster_Machines-of-Knowledge.png" alt="Poster Machines of Knowledge" style="width:50%; float:left; padding:10px";> 
 
 **Figure 1:** Overview of the “Machines of Knowledge” course framework.
 
