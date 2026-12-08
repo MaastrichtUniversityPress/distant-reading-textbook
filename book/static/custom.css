@@ -1,0 +1,6 @@
+.bd-article img {
+  max-width: min(100%, 800px);
+  height: auto;
+  padding: 10px;
+  box-sizing: border-box;
+}

@@ -47,7 +47,11 @@ sphinx:
 
     html_last_updated_fmt: '%B %-d, %Y'
 
+    html_css_files:
+      - custom.css
+
     html_static_path:
+      - docs
       - logos
       - python
       - python_dsri
@@ -55,9 +59,9 @@ sphinx:
       - screenshots_distant_reading
       - screenshots_dsri
       - sample_analyses
+      - _static
       - stopwords
       
-
     external_toc_path: "_toc.yml"
     external_toc_exclude_missing: true
 
