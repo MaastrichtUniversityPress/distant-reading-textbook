@@ -51,7 +51,6 @@ sphinx:
       - custom.css
 
     html_static_path:
-      - docs
       - logos
       - python
       - python_dsri
