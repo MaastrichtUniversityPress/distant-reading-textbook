@@ -102,7 +102,7 @@ parts:
             title: YouTube
             sections:
               - file: docs/pages_datacollection_youtube_scraper
-                title: Collecting YouTube Comments
+                title: Python code for YouTube
           - file: docs/pages_datacollection_googlenews
             title: Google News
           - file: docs/pages_datacollection_wdsa
