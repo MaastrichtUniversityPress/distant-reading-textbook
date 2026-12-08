@@ -49,9 +49,14 @@ sphinx:
 
     html_static_path:
       - logos
+      - python
+      - python_dsri
+      - screenshots_dataset_explorer
       - screenshots_distant_reading
+      - screenshots_dsri
       - sample_analyses
       - stopwords
+      
 
     external_toc_path: "_toc.yml"
     external_toc_exclude_missing: true
